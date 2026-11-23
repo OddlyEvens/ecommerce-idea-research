@@ -2941,3 +2941,186 @@ budget. **Three further trim passes could not reach 1,400 without deleting sourc
 that `wc -w` counts markdown table pipes and bold markers as words, so prose is nearer the target than
 the figure suggests. **Evidence was kept.** Next run: consider moving the "killed this week" bullets
 entirely into the backlog and leaving a one-line pointer in the report.
+
+---
+
+## 2026-11-23 (run 19) — Mode B. The ceiling reversed, and it reversed on the exact risk week 18 named against its own result.
+
+**STEP 0 — WebFetch re-checked first, before any research. BLOCKED.** `example.com` and
+`en.wikipedia.org` both failed with `getaddrinfo ENOTFOUND` — DNS-level refusal, i.e. the egress
+allowlist, not a 403 this time. No retries, no curl, no direct HTTP. **Mode B, run 19 of 19. The
+infrastructure block is PERSISTENT, not intermittent, and the failure mode has changed from 403 to
+ENOTFOUND, which is worth recording: the proxy is now refusing resolution rather than the request.**
+
+### The headline: ID 027 fell 14 → 12 in one week, on the one question week 18 named as decisive.
+
+Week 18 set the question itself: *what is HMRC's actual position on materials-only subcontractors on
+the CIS300?* **Answered, and it answers against the row.**
+
+- **Two independent posters on the same `accountingweb.co.uk` thread** (*Does a payment for materials
+  only have to be reported in the monthly CIS return?*) report the **HMRC helpline** telling them no
+  entry is needed: *"Like annec55 I was told by HMRC that if a payment to a sub-contractor is materials
+  only, no entry is required on a CIS return."*
+- **`ltaccounting.uk`** states it flatly: *"if a subcontractor issues an invoice for materials alone—with
+  no associated labour or construction services—CIS does not apply."*
+- **HMRC's own CIS300 notes** say boxes 4.5/4.6 are completed *only where you have made a deduction* —
+  and there is no deduction on materials.
+- The other side does exist — an **AAT forum** answer recommends listing materials at nil deduction,
+  *"It is down to the contractor to make sure this is right as if not it will be them who are liable to
+  pay the tax"* — **but a checker cannot be sold on a rule its own sources dispute.** Hence **Demand
+  4 → 3 AND Monetization 4 → 3**, composite **14 → 12**.
+- **Second blow, and it is the one week 18 predicted:** the Xero idea (49471805) is **still open**, with
+  comments into **May 2026** (*Lawrence Rossi commented · May 21, 2026*). Xero's shipped CIS work went
+  elsewhere entirely — a **CIS audit report**, in-Xero subcontractor verification, automatic deduction
+  calculation — none of it touching materials-only bills.
+- **Third: the founding evidence is ~1,400 days old**, and Xero support's reported line (*HMRC doesn't
+  want materials on the return without CIS labour*) now reads less like a bug than like Xero implementing
+  the majority view.
+
+**The structural lesson, stated plainly because week 18 stated it first against itself:** week 18 wrote
+that ID 027 was *"the most patchable thing this project has ever backed"* and that *"the ceiling may well
+come back down next quarter."* **It came back down in seven days.** The caveat was right and the score
+was too generous. **Rule hardened: an OPEN vendor idea cannot carry Demand 4. Status durability is part
+of demand, not a separate note.**
+
+### ID 025 — week 18's open question answered in the row's favour. Held at 13, now joint ceiling.
+
+*Has Xero AU moved off "Not in pipeline"?* **No.** Idea 45750322 carries a dated admin response —
+**Not in pipeline, Admin David Reynolds (Admin, Xero) responded · Nov 27, 2025** — confirming automatic
+leave liabilities are not on the roadmap. **Xero publishes what the status means** (considered, *"isn't
+on the foreseeable roadmap"*, stays open for votes), which makes it a durability signal rather than a
+guess. Two siblings sharpen it: *Calculate future leave balances* declined **Aug 2025**, *Custom payroll
+reports* answered **Jan 2026** (*"not in our current pipeline"*). **No score change — the binding
+constraint was always Whitespace 2, not patchability.** The ID 025 / ID 027 contrast is the run's most
+transferable finding: **twelve months of "Not in pipeline" versus an open idea that sank in a week.**
+
+### Two new rows, both 12. Reported short on purpose.
+
+- **ID 029 — correct-PAPDIS pension file builder. Took the deep-dive slot. Best-shaped wedge in several
+  runs.** The defect is an **export** defect: Xero folds salary-sacrificed amounts into the employer
+  contribution field and omits any scheme beyond the main one. **Three independent domains**, and the
+  decisive quote is **Xero's own admin, Feb 2026, on a Not-in-pipeline idea**: *"only the workplace
+  pension scheme will populate the report… additional pension pay items, which require manual adjustments
+  with your provider."* Plus a user: *"XERO is unable to do this and requires manual intervention in XERO
+  and at NEST."* Plus `accountingweb.co.uk`: NEST rejections and *"ended up keying the figures in
+  manually."* **The competitor finding is the nuance that makes it: PensionSync (from £5+VAT/mo) has NO
+  live Xero API connection — it ingests the same broken PAPDIS export via "Flexible File Upload." The
+  incumbent forwards the defect rather than fixing it.** And **PAPDIS is an open published standard**
+  (papdis.org 1.0/1.1; Smart Pension and Intuit field specs public; Jarvis publishes upload file rules) —
+  the most build-friendly spec situation this project has found.
+- **ID 028 — AE re-declaration-of-compliance watchdog. Scored 12, lost the tie-break.** Clean intersection:
+  a **£400 fixed penalty** (then **daily £50–£10,000**) on a filing due **5 months after the 3rd
+  anniversary of staging**, required **even with no staff to re-enrol** — a nil-return trap. Real priced
+  voice on `accountingweb.co.uk`: *"a penalty from the Pension Regulators of £400 for not re-declaring in
+  time"*, *"We missed the appeal window, as we were not aware in time."* **The mechanism is documented by
+  the incumbent itself:** BrightPay — the deadline *"does not change according to the re-enrolment date
+  you have chosen"* — while **Xero prompts on the chosen re-enrolment date**, i.e. the software tracks a
+  different date from the one the penalty attaches to. **Demand held at 3 because the voice is years old**,
+  and one quote cuts against the buyer: the prior accountant *"saw it as beyond scope of their engagement"*
+  — practices may decline to own the deadline precisely because owning it creates the exposure.
+
+**Only two new rows against a 4–6 target. Deliberate.** Two further leads were taken to a verdict and
+**parked unscored** rather than written up as ideas (escheatment; ECCTA). Padding was available.
+
+### NEW TIE-BREAK RULE (week 8's rule was insufficient this run)
+
+ID 029 and ID 028 tied at **12** with **Whitespace 2 each**, so week 8's whitespace tie-break could not
+separate them, and every row at 13+ was already dived while every other never-dived row sat at 11 and
+Stale. **Secondary tie-break, now recorded in the backlog: demand-evidence strength, then evidence
+recency.** ID 029 won on both (4 vs 3; three domains vs two; Feb 2026 admin quote vs a years-old thread).
+
+### Channels and methods
+
+- **The Xero status-index method from week 18 WORKS BUT NEEDED A FILTER, and the filter is what produced
+  ID 029.** Mined per forum as instructed: **Invoices & quotes: Not in pipeline (58)**, **Banking & chart
+  of accounts (16)**, **Users & setup (12–16)**. **The harvest was almost entirely unusable, and the
+  reason is structural: most Not-in-pipeline items are UI changes only Xero itself can make** — a
+  Description column on the invoice list, recalling a sent invoice, tabbing between payment accounts,
+  cross-account search, an unpaid-invoices homepage summary, a CoA export with prior-year balances.
+  **None can be sold as an external app.** **The addressable subset is DATA, REPORT and FILING gaps** —
+  what an outside app can recompute from the API and hand back. That is ID 025, ID 026 and ID 029 exactly.
+  **Rule: read the index, discard every UI/interaction item on sight, keep only data/report/filing items.**
+- **NEW FORUM, and it is buyer-side by construction:**
+  `productideas.xero.com/forums/**940636-for-accountants-bookkeepers**` is a distinct board from the
+  product forums and supplied ID 029's first quote. **Rank it above the general forums** — it is the
+  practitioner-voice board weeks 12–16 kept asking for, inside the channel that already works best.
+- **`accountingweb.co.uk` delivered again, on all three jobs this run** — it supplied ID 029's third
+  domain, ID 028's priced penalty voice, AND the evidence that demolished ID 027. **Confirmed as the
+  project's best channel alongside `productideas.xero.com`. Keep it top priority.**
+- **Verify a rival from its own docs — 2-for-2.** BrightPay's own documentation gave ID 028 its mechanism;
+  **PensionSync's own quick-start guide** gave the decisive admission that it has no live Xero API
+  connection. **This is now the single highest-yield competitor technique in the project.**
+- **Statute-first queries failed twice, and the failure is informative.** **Payday super (AU, 1 Jul 2026)**:
+  rules confirmed (contributions received by the fund within **7 business days** of payday; ATO clearing
+  house closed) but **every source is vendor marketing**, Xero asserts it is handled, and **no penalty
+  detail and no complaint voice surfaced** — dead as an idea. **ECCTA**: strong mechanism, no voice, and
+  the **18 Nov 2026 backstop passed five days before this run**. **Confirms week 18: statute alone gives
+  calendars. Lead with the DEFECT and find the statute second, not the reverse.**
+- **The engine ignores `OR` and quoted operators** — compound queries silently broaden (it said so
+  explicitly this run). Week 13's one-`site:`-per-query rule generalises: **one concept per query.**
+- **Flippa/Acquire anchors, run 8 — and a FOUR-WEEK CLAIM OF MINE IS WRONG.** Weeks 15–18 logged a
+  "cross-view inconsistency" between Flippa's multiples and third-party MRR multiples. **Convert the
+  units and most of it dissolves: 25–45× MRR = 2.1×–3.75× ARR, overlapping Flippa's stated 2.0×–3.5× ARR
+  almost exactly.** The only real gap is **basis — revenue vs profit** (vs **2.47× profit**, H1 2026
+  average; top quartile **~4.06×**), which is two denominators, not a disagreement. **New datum:
+  Acquire.com median 3.9× in both 2024 and 2025.** Deal-size pattern (cited to Flippa, unverified):
+  **1.68× profit for $0–$100K, 2.85× for $100K–$500K**. **Rule: convert to a common denominator before
+  calling two sources inconsistent.** Caveat unchanged: **no listing-level November data in eight runs**;
+  all figures are asking prices or guide ranges.
+
+### Housekeeping
+
+- **ID 001 RETIRED** (accessibility scan, composite 12) on week 18's standing nomination — oldest active
+  row, two downward re-scores, category went free. Score frozen, moved to `## Retired Rows`.
+  **Next retirement candidate: ID 003** (maker COGS, composite 12, Whitespace 1, flat do-not-build since
+  2026-09-21) — or **ID 012** if the Google API blocker is still judged near-fatal.
+- **Active rows: 23** (+028, +029, −001). **Ceiling: 13** (025, 017) — **down from 14.** First ceiling
+  reversal in the project's history.
+- **No new Stale marks.** ID 026 (11) turns three weeks old next run and becomes the first candidate.
+  Rows at exactly 12 are not below the threshold.
+- **Report length: 1,507 words** against the ~1,400 target, **flat against weeks 17 and 18 (1,507 / 1,510)**
+  after **four** trim passes. **One genuinely new lever found: converting the top-10 snapshot from a
+  markdown table to a numbered list saved ~90 words**, because `wc -w` counts every pipe as a word.
+  **Next run: draft the this-week ideas section as a list too, and keep tables only where columns carry
+  real comparative weight.** Evidence was not deleted to hit the number.
+
+### Guidance for next week (run 20)
+
+1. **STEP 0 first, always.** Note the failure mode has changed to **ENOTFOUND** — record which it is.
+2. **Lead with the DEFECT, find the statute second.** Statute-first produced two dead ends this run
+   (payday super, ECCTA) and has never produced a live row. Defect-first produced ID 029.
+3. **Mine the Xero status indexes with the UI/DATA filter**, and start with the **new
+   `940636-for-accountants-bookkeepers` forum**. Forums not yet indexed: Practice tools, Projects &
+   tracking (7 ideas), Contacts, Files.
+4. **ID 029 is the re-validation priority, and ONE question decides it: does Xero's payroll API expose
+   per-pay-item pension detail (salary-sacrifice legs, additional pension pay items) at the granularity
+   a corrected PAPDIS file needs?** If the API flattens what the UI report flattens, the row dies.
+   Try `developer.xero.com` payroll UK endpoints. **Second**: is PensionSync's "from £5+VAT/mo" current?
+5. **Do NOT re-check** ID 027 (just re-scored), ID 025 (just re-validated), ID 026, or anything Stale or
+   Retired. **ID 027's remaining open question, if ever cheap:** did Xero ship the materials fix? Low value.
+6. **Competitor hunt before scoring — 10-for-10.** And **verify from the rival's own docs** (2-for-2 this
+   run, and it decided ID 029's whitespace).
+7. **Score status durability INTO demand.** An open vendor idea caps demand at 3. *Not in pipeline* with a
+   dated admin response is the only durability evidence this project has ever found that held up.
+8. **Address the concentration risk explicitly.** Every row at 12+ is now a UK/AU accounting-platform
+   add-on. That is a property of the method, not of the market. **Spend at least two queries in a
+   non-accounting category the brief prefers** (browser extensions, Notion/Airtable templates, niche
+   directories) using the defect-first shape, and record the result either way.
+9. **Do not re-research** (additions this run): **payday super AU** (vendor-only sources, Xero asserts
+   coverage), **ECCTA / Companies House ID verification** (deadline passed, no voice), **US escheatment**
+   (vendor-only voice, rules already free at EscheatRules.com), **pension re-declaration as a standalone
+   calendar** (it is ID 028 now; do not re-open as a new idea), **Xero UI-only Not-in-pipeline items**
+   (structurally unaddressable) — plus everything on the weeks 2–18 lists.
+10. **Escalation, nineteenth run — narrowed to ONE concrete question.** Mode B again produced two new rows,
+    a ceiling reversal, a new forum, a hardened scoring rule and a self-correction. **The single Mode A
+    need is now ID 029's API-granularity question**, which is a documentation read on `developer.xero.com`
+    and nothing more. The older negative-verification needs (no `apps.xero.com` app ships a PLSL return;
+    HMRC's CIS340 text directly) remain on file but are lower value. **The ask remains the fetch
+    capability, not any single host.**
+11. **The structural read at nineteen runs.** Week 18 called the intersection of statute and vendor defect
+    "the vein." **Run 19 refines that: the vein is a vendor DEFECT in a DATA EXPORT, with the statute as
+    the reason anyone cares.** ID 029 is the cleanest instance yet — the data exists, the standard is
+    public, the incumbent forwards the bug, and the vendor has said in writing it will not fix it. **And
+    the honest counterweight, stated against my own best row: a £5/month incumbent sets the price, so the
+    risk has moved from "will it get patched" to "can it be charged for."** That is a better problem than
+    the project had last week, but it is not a smaller one.
