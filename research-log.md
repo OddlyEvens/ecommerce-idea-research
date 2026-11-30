@@ -3124,3 +3124,232 @@ recency.** ID 029 won on both (4 vs 3; three domains vs two; Feb 2026 admin quot
     the honest counterweight, stated against my own best row: a £5/month incumbent sets the price, so the
     risk has moved from "will it get patched" to "can it be charged for."** That is a better problem than
     the project had last week, but it is not a smaller one.
+
+---
+
+## 2026-11-30 (run 20) — Mode B. A new primary-source channel opened, and it re-scored a row inside the hour.
+
+**STEP 0 — WebFetch re-checked first, before any research. BLOCKED.** `example.com` and
+`en.wikipedia.org` both failed with `getaddrinfo ENOTFOUND` — identical to run 19, i.e. DNS-level
+refusal by the egress allowlist. No retries, no curl, no direct HTTP. **Mode B, run 20 of 20. The
+block is PERSISTENT and the failure mode has now been ENOTFOUND (not 403) for two consecutive runs.**
+
+### The headline: `caselaw.nationalarchives.gov.uk` works, and it is the best new demand channel since AccountingWEB.
+
+Found by accident inside ID 028's mandatory pre-dive competitor check, and it immediately moved a
+score. First-tier Tribunal penalty appeals give what neither vendor marketing nor a five-year-old
+forum thread can: **a named party, a dated penalty notice, a quantified amount, and the taxpayer's
+own failed excuse.** It supplied, in two queries:
+
+- **Mill Hill Motors Ltd v The Pensions Regulator [2024] UKFTT 408 (GRC)** — fixed penalty notice
+  **24 Oct 2023** for failing to re-declare by the Compliance Notice deadline (early Aug 2023);
+  re-declaration not completed until **6 Dec 2023**.
+- **Summerhouse Solutions Limited v TPR [2026] UKFTT 10 (GRC)** — a **£400** appeal lost on
+  jurisdiction because the review request fell outside the statutory **28 days**: *"the tribunal
+  cannot reach the merits because jurisdiction is absent."* **A 2026 judgment — the most recent hard
+  evidence this project has ever cited.**
+- **Practical Law** (`uk.practicallaw.thomsonreuters.com/w-041-8827`) — a further £400 re-declaration
+  appeal dismissed for **no reasonable excuse**.
+- *Talkative Ltd* (TC07172), which carried ID 030.
+
+**Sibling routes that also returned real text:** `iclr.co.uk`, `uk.practicallaw.thomsonreuters.com`,
+`assets.publishing.service.gov.uk` (Upper Tribunal PDFs). **Rank the class immediately below
+`accountingweb.co.uk` and `productideas.xero.com`.**
+
+**Query shape that worked:** *party name + regulator + penalty amount + "tribunal"*, or the exact
+statutory duty name + "penalty appeal". **The shape that FAILED:
+`site:caselaw.nationalarchives.gov.uk` with four stacked concepts** — returned unrelated HMRC and
+pensions cases. **Week 13's one-concept-per-query rule holds for a seventh run.**
+
+**And its specific limit, recorded in the same breath as the find, because it bound a score this
+week: tribunal evidence proves a penalty regime BITES; it never contains a buyer saying they would
+pay for software.** That is exactly what held ID 030's demand at 3. **Rule: do not let penalty
+evidence stand in for willingness-to-pay evidence.**
+
+### ID 029 — week 19's single deciding question ANSWERED, in the row's favour. 12 → 13.
+
+The question was whether Xero's UK payroll API exposes per-pay-item pension detail at the granularity
+a corrected PAPDIS file needs. **It does, at line level.** The UK payroll Go SDK generated from Xero's
+own OpenAPI spec defines **`DeductionLine` with `DeductionTypeID` and `Amount`** on the payslip,
+fetched by `GET /Payslips/{PayslipID}`; deduction *types* carry a category plus flags for
+pension-relatedness (calculation types FixedAmount / PercentageOfGross). The AU and NZ payslip pages
+on `developer.xero.com` show the same shape. **So the flattening is a defect in the REPORT/EXPORT,
+not in the data — which is the single most important thing to know about this row.** Feasibility
+3 → 4, composite 12 → 13, joint ceiling with 025 and 017.
+
+**Caveat recorded honestly: Xero's own UK Payslip documentation page never surfaced in four queries.**
+The UK confirmation is SDK-level (spec-generated, reliable) plus a ~1,081-day-old third-party page.
+Feasibility 4 not 5 because PAPDIS generation and per-provider upload rules remain real work.
+**PensionSync price re-checked: still only "from £5+VAT/mo", undated, priced by scheme count. Week
+19's pricing risk stands undiminished.**
+
+### ID 028 — composite unchanged at 12, composition changed in BOTH directions. Took the dive slot.
+
+- **Demand 3 → 4** on the tribunal evidence above, plus the mechanism confirmed from **TPR's own
+  pages** rather than BrightPay's manual: five calendar months after the third anniversary of the
+  duties start date, *"does not change according to the re-enrolment date you chose"*, due *"whether
+  or not there is anyone to re-enrol"*, later cycles from the previous re-enrolment date.
+- **Monetization 3 → 2, and this is the run's most uncomfortable finding: TPR already runs the alert
+  service, free.** An initial letter *"some 8 months before the deadline"*, a second *"act now"*
+  reminder ~3 months out, and **SMS reminders sent *"only where our records show they have yet to
+  complete and submit their re-declaration"*.** A paid watchdog sells an alert the regulator gives away.
+- **Whitespace held at 2, not cut to 1, for one reason: every TPR channel reaches the EMPLOYER, never
+  the agent who files — and the tribunal record shows employers who received both letters still
+  missed the deadline.** No priced direct competitor confirmed; an AccountancyManager query returned
+  nothing about its deadline engine. **Unfinished: does AccountancyManager / Senta / Karbon
+  auto-generate the AE re-declaration deadline?**
+- **Dive slot resolved by rule, and week 19's new tie-break earned its keep on its first outing.**
+  ID 028 and the new ID 030 tied at 12 with Whitespace 2 each (week 8's rule useless again); the
+  secondary tie-break — demand strength, then recency — gave it to 028, 4 vs 3.
+
+### ID 030 — the one new scored row. ERS annual-return watchdog, composite 12.
+
+**The decisive fact is the exact inverse of ID 028's, which is why the two rows differ on
+monetization: HMRC sends nothing.** Shoosmiths, flatly: *"HMRC do not send reminders or notices to
+file in respect of these ERS annual returns."* Any UK company giving shares or options to an employee
+or director must register each scheme and file by **6 July**, **nil return included**, with **no
+small-company exemption**; £100/scheme automatic, +£300 at three months, £10/day after nine, up to
+£5,000 for inaccuracy. *Talkative Ltd* lost pleading ignorance — *"neither ignorance of the law or
+reliance on a third party is a reasonable excuse"* (s421JC(8) ITEPA).
+
+**The product is DISCOVERY, not the calendar** — schemes take *"up to 2 weeks"* to go active and
+*"the employer will need to register ALL schemes online before agents can view them"*, so the agent
+is structurally blind until the client acts. Detection via the **free Companies House API** (SH01
+allotments, confirmation-statement share changes). **Build-friendliness matches PAPDIS: HMRC
+publishes full ODS technical notes per template** (`Other_Grants_V3`/`V4`, EMI, SIP, SAYE) and warns
+that mismatched formatting *"will result in errors and the return won't upload"*.
+
+**Competitor hunt ran before scoring — 11-for-11 — and it cut whitespace 3 → 2:** Vestd has an
+accountants-facing page advertising that *"annual returns, EMI notifications and nil returns are
+tracked against their actual deadlines"* with pre-filled data, from £25/mo per Software Advice.
+**But a cap-table platform cannot track a scheme it does not hold** — that gap is the row.
+**Demand held at 3 deliberately: adviser and law-firm commentary plus one tribunal case is NOT buyer
+voice. No accountant was found saying they would pay. That is the row's first weakness to attack.**
+
+### Five kills and one park. Padding was available and was not used.
+
+1. **Xero AU BAS / activity-statement cluster — DEAD on a structural barrier that now generalises.**
+   Four Not-in-pipeline ideas cluster here and Xero's answer looks like a gift
+   (*"because the validation is triggered by the ATO's system, there's limited action we can take
+   within Xero Tax"*, workaround *"lodge… through the ATO Portal"*). **But the Portal is free and
+   programmatic lodgement needs ATO Operational Framework / SBR DSP certification.** **NEW STANDING
+   RULE: an idea whose value is LODGING to a government endpoint is out of scope; only PRE-filing
+   computation and POST-filing evidence are in scope.** This rule retroactively protects ID 027,
+   ID 028 and ID 030, all of which stop short of filing.
+2. **Mandatory payrolling of benefits in kind (UK, phase 1 from 6 Apr 2027) — DEAD. Statute-first
+   failure number three in two runs.** Ten sources, **every one** an accountancy firm's or vendor's
+   marketing post; the only quotable lines are advisers saying *"speak to your payroll software
+   provider about its readiness"*. No voice, no priced pain, and IRIS/BrightPay/Sage must all ship it.
+3. **Nursery / early-years funding headcount — DEAD, slot occupied.** Funding Loop states the gap in
+   its own marketing and **already does the clever part via a Chrome/Edge extension**.
+4. **Trust Registration Service annual declaration — DEAD on the penalty premise.** HMRC penalises
+   only **deliberate** failures and **warns first**. No automatic penalty, no watchdog.
+5. **Airtable multi-record PDF/report export — DEAD on an expired premise** (threads ~2,665 and
+   ~1,270 days old; Interface printing has since shipped).
+6. **PARKED, not scored: UK ATED relief-declaration watchdog.** Six domains in one query, a real
+   penalty cascade (£100, £10/day to 90 days, then £300 or 5%), **a relief declaration required even
+   at nil charge**, and the FTT rejecting both ignorance and proportionality on nil returns. **Parked
+   because the competitor check FAILED ON QUERY CONSTRUCTION — it returned only US property-tax
+   software (Drake $1,295/yr, Stessa ~$12–15/mo, Deduction $999/yr) and never reached the UK market.**
+   **Lesson, and it is a rule: a null competitor result from a query that never reached the market is
+   not whitespace.** Second open question: HM Land Registry CCOD licensing for commercial use.
+
+### Channels and methods
+
+- **Xero status-index mining with week 19's UI/DATA filter — ran on all four untried forums and the
+  yield was near zero. The filter works; the seam is thinning.** Practice tools (29 Not-in-pipeline),
+  Projects & tracking (7), Contacts & documents (19), Users & setup (12), Reports & tax (50),
+  Invoices & quotes (56–61) were all indexed. **Almost everything is either UI-only** (single-screen
+  client list, a built-in calculator, a notes column, bulk client reassign) **or already answered
+  with "export the report to PDF/Excel"** — Xero's own stock reply, which pre-empts the external app.
+  Only two data items looked addressable at all (a supplier-details report with emails/bank details;
+  a repeating-invoices report) and both are worth ~£0. **Judgement: the Xero board is now a
+  LOW-YIELD seam, not a dead one. Budget it two queries, not six, and prefer `940636-for-accountants-bookkeepers`.**
+- **`site:reddit.com` returned ZERO Reddit results on two differently-phrased queries. THIS
+  CONTRADICTS the week-16 "METHOD UNLOCK" entry in the backlog and that claim is now withdrawn:
+  Reddit reachability under Mode B is INTERMITTENT, not unlocked.** Spend at most one query on it.
+- **`community.gusto.com` — ZERO results.** The last-but-one untried sibling board; strike it.
+  `community.godaddy.com` is now the only untried one.
+- **`capterra.com` confirmed working a fifth run** — returned unprompted review text (*"being able to
+  export GL items into excel or even pdf"*; *"I wish I could force the software to 'name' certain
+  vendors the way I like"*). **The reliable fallback when a vendor board is dead.**
+- **Chrome-extension takeover / retroactive-paywall method — FAILED A THIRD TIME; now RETIRED** as
+  week 18 proposed. One useful mechanical fact explains why it can never work: a Web Store ownership
+  transfer **keeps the same extension ID and users get no notice**, so there is no review-voice
+  signal to find.
+- **Verify a rival from its own docs — 3-for-3.** Vestd's own accountants page decided ID 030's
+  whitespace, exactly as PensionSync's and BrightPay's did last run. **Still the highest-yield
+  competitor technique in the project.**
+- **Pricing/valuation anchors — SKIPPED this run, deliberately, for the first time in nine runs.**
+  Run 19 reconciled the four-week "inconsistency" by unit conversion and the figures have not moved
+  in two months; re-querying them is ritual. **Resume only if a listing-level datum appears or a
+  priced competitor needs an anchor.** (The standing caveat is unchanged: still no listing-level data
+  in nine runs; everything on file is asking prices or guide ranges.)
+
+### Housekeeping
+
+- **ID 003 RETIRED** (maker COGS, composite 12) on week 19's standing nomination. Score frozen,
+  moved to `## Retired Rows`. **Next retirement candidate: ID 012** (Google review archive, 12,
+  Feasibility 2 on a near-fatal Google API blocker) — **or ID 006** if the ARL enforcement premise
+  is judged to have gone quiet.
+- **ID 026 marked STALE**, exactly as week 19 predicted. Next Stale candidate: **ID 030 or ID 028**
+  turn three weeks old in run 23, but both sit at 12 and so are above the threshold; realistically
+  **no new Stale mark is due until a row at 11 ages**.
+- **Active rows: 23** (+030, −003). **Ceiling: 13, now three-way** (025, 017, 029) — recovered from
+  last week's reversal, and recovered on evidence rather than on a new row.
+- **Report length: 1,490 words** against ~1,400, after four trim passes — **the first sub-1,500 report
+  in four runs** (1,507 / 1,510 / 1,507 / 1,490). The remaining overage is almost entirely the
+  this-week evidence table, where `wc -w` counts every pipe. **Next run: the brief requires a table
+  there, so keep it but hold evidence cells to the two or three load-bearing quotes and let the
+  backlog carry the full text — that is what bought the last 21 words.** No evidence was deleted to
+  hit a number.
+
+### Guidance for next week (run 21)
+
+1. **STEP 0 first, always.** Two runs of ENOTFOUND; record which failure mode appears.
+2. **ID 030 is the re-validation priority, and ONE question decides it: will an accountant pay?**
+   The row's demand is 3 purely for want of buyer voice. Hunt it on `accountingweb.co.uk` Any Answers
+   with defect-first phrasing (ERS registration friction, agent visibility, a missed 6 July), **not**
+   on law-firm commentary, which is saturated and adds nothing. If no buyer voice exists, demand stays
+   3 and the row should not be dived.
+3. **The ATED park needs two cheap answers before it can be scored:** a **UK-phrased** competitor
+   query, and HM Land Registry CCOD commercial-licence terms. **Do not score its whitespace on this
+   run's null result.**
+4. **Dive slot for run 21, if nothing new outranks it: ID 030 at 12** — the only never-dived row at
+   12 once 028 is marked. Everything else never-dived sits at 11 and Stale.
+5. **Do NOT re-check** ID 029, ID 028 (both just worked), ID 026, ID 027, ID 025, or anything Stale
+   or Retired.
+6. **Lead with the DEFECT, find the statute second.** Statute-first is now 0-for-5 across three runs.
+   Defect-first produced ID 029 and ID 030's usable half.
+7. **Use the new caselaw channel for DEMAND, never for willingness-to-pay.** One concept per query.
+8. **Spend the Xero board budget down to two queries** and reallocate to `caselaw` + `capterra` +
+   `accountingweb`. The three untried-board leads are now exhausted bar `community.godaddy.com`.
+9. **Concentration risk — the honest read changed this run and should be stated, not just repeated.**
+   Every row at 12+ is still UK/AU accounting compliance, and two non-accounting probes (Airtable,
+   Chrome extensions) failed again, which is five consecutive failures for the brief's preferred
+   categories. **But ID 030 and ID 028 both run on free public data with NO vendor API, so platform
+   dependency — the risk that actually killed ID 011 — is down even though category concentration is
+   not.** Keep spending two queries a run outside accounting, and **record the failure rate rather
+   than quietly retrying**: at five-for-five, the honest conclusion may be that those categories do
+   not support this evidence bar, and that is a finding worth writing up.
+10. **Do not re-research** (additions this run): **Xero AU BAS / activity-statement lodgement cluster**
+    (DSP certification), **mandatory BiK payrolling 2027** (vendor marketing only), **nursery funding
+    headcount** (Funding Loop), **Trust Registration Service annual declaration** (deliberate-only
+    penalties), **Airtable report export** (premise expired), **Xero OSS/IOSS filing** (Xero states
+    HMRC provides no public API — confirms the existing crossed-out lead), **Chrome-extension
+    takeover as a method** (retired, 0-for-3) — plus everything on the weeks 2–19 lists.
+11. **Escalation, twentieth run — the Mode A need has SHRUNK, and that is worth saying.** Run 19's one
+    concrete Mode A need was ID 029's API-granularity question; **it was answered this run under Mode
+    B, from an SDK and a third-party reference.** The remaining fetch-only items are now minor:
+    Xero's own UK Payslip page (to replace SDK-level inference with a direct read), HM Land Registry
+    CCOD licence terms, and PensionSync's current price. **Mode B has now produced 20 consecutive runs
+    of scorable output, a new primary-source channel, and the answer to the one question we said
+    needed Mode A. The ask remains the fetch capability, but the case that the project is blocked
+    without it is weaker this week than last.**
+12. **The structural read at twenty runs.** Run 19 called the vein "a vendor DEFECT in a DATA EXPORT,
+    with the statute as the reason anyone cares." **Run 20 adds the complement, because ID 030 has no
+    vendor in it at all: a STATUTORY DUTY WITH NO REMINDER AND A DISCOVERY PROBLEM.** ID 028 and
+    ID 030 are the same shape mirrored — one has a regulator that reminds the wrong person, the other
+    a regulator that reminds nobody. **The second is the better product and it scored lower, because
+    the thing this project still cannot find is anyone saying out loud that they would pay. Twenty
+    runs in, that is the binding constraint — not access, not channels, not scoring discipline.**
