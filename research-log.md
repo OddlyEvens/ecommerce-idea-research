@@ -3353,3 +3353,184 @@ voice. No accountant was found saying they would pay. That is the row's first we
     a regulator that reminds nobody. **The second is the better product and it scored lower, because
     the thing this project still cannot find is anyone saying out loud that they would pay. Twenty
     runs in, that is the binding constraint — not access, not channels, not scoring discipline.**
+
+---
+
+## 2026-12-07 (run 21) — Mode B. A deep dive published last week was reversed by one query.
+
+**STEP 0 — WebFetch re-checked first, before any research. BLOCKED.** `example.com` and
+`en.wikipedia.org` both failed with `getaddrinfo ENOTFOUND`. **Mode B, run 21 of 21. The block is
+PERSISTENT and the failure mode has now been ENOTFOUND (not 403) for THREE consecutive runs** — i.e.
+DNS-level refusal by the egress allowlist, stable. No retries, no curl, no direct HTTP.
+
+### The headline: ID 028 was deep-dived on 2026-11-30 and is dead by 2026-12-07.
+
+Week 20 left exactly one question open on it: *"does AccountancyManager / Senta / Karbon
+auto-generate the AE re-declaration deadline?"* **The answer came from a direction I was not
+looking in — not the big suites, but two small purpose-built rivals that state the feature in their
+own marketing.** `deadlio.com`: *"set Auto-enrolment to Enrolled, enter the Duties start date and
+the Last re-declaration submitted. Deadlio calculates the next re-declaration deadline"*, and
+records completion to roll the client into the next cycle. `remindoo.co`: *"automated pension
+workflows designed to track staging dates and re-enrolment windows."* **Both are ACCOUNTANT-facing,
+which destroys the single argument that held ID 028's whitespace at 2 last week** (that every TPR
+channel reaches the employer, never the agent who files). Whitespace 2 → 1, composite 12 → **11**,
+verdict do not build. Demand stays 4 — the tribunal evidence is untouched.
+
+**METHOD FAILURE, stated plainly because it cost a dive slot.** I searched for the feature *inside
+the incumbents I could name* and never searched for a *small purpose-built rival*. The query that
+found it was the duty name plus deadline-tracking language, not a vendor name.
+**NEW STANDING RULE: before scoring whitespace, query the DUTY DIRECTLY ("<duty name>" + software /
+tracked / calculates), not only the incumbents by name.** This rule is now the project's cheapest
+protection against a wasted dive, and it also capped ID 031 this same run.
+
+### ID 030 — week 20's one deciding question ANSWERED in the row's favour. 12 → 13, and it took the dive.
+
+The question was whether PRACTITIONER voice exists or only law-firm commentary. **It exists, and
+`accountingweb.co.uk` Any Answers produced it on the first defect-first query.**
+`/any-answers/submitting-an-ers-return`: a poster blocked by the client's own login loop; the client
+*"must also notify HMRC of the scheme through their Gateway account, or the agent's online authority
+won't show the scheme"*; postal activation codes add delay; **"around 45 days to sort out."**
+`/any-answers/ers-registration`: the employer company must register; HMRC guidance and helplines
+*"unhelpful."* A third thread: clients who *"run several scheme types and lose the paperwork."*
+Second independent domain on agent blindness: **Crowe** — *only the company can register a plan;
+ERS agents can only view registered plans*. Demand 3 → 4, composite **13**.
+
+**Best new fact about the row: ICAEW confirms EMI options not notified by 6 July LOSE EMI STATUS
+ENTIRELY** — a consequence far worse than £100 and purely a discovery failure. Registration lead
+time re-confirmed from two further domains (*"up to 10 days"*, *"several weeks for first-time
+filers"*), tightening week 20's *"up to 2 weeks."*
+
+**Pre-dive competitor check ran — 12-for-12 — and found a SECOND incumbent on the generation half:
+Carta** fills the ODS from cap-table data and emails it (*"review it, add any missing information
+and then upload it to HMRC"*). With Vestd from week 20 that is two cap-table platforms doing the ODS
+work. **Whitespace HELD at 2, not cut, because the row was already repositioned as DISCOVERY-first
+and neither rival can see a scheme it does not hold — but the ODS half is now commodity and must be
+treated as such.** Monetization HELD at 3 deliberately: **the loudest pain practitioners voice is
+HMRC authorisation plumbing, which no software can fix.** That is the row's uncomfortable fact.
+
+### ATED park CLOSED — both week-20 blockers answered, scored as ID 031 at 11.
+
+1. **CCOD licensing — answered, and it is a real negative.** GOV.UK: the dataset (now *"UK companies
+   that own property in England and Wales"*) is free *"for non-commercial use"* and **"A commercial
+   licence is required to use the data in a product or service that is sold"**, with a 3-month
+   exploration licence. A third-party licence summary adds Royal Mail / Ordnance Survey address
+   restrictions, HMLR audit rights, end-user records for 12 months, and no direct marketing.
+   **This is the sharp contrast with ID 030's free Companies House API: the duty-detector half
+   carries a licence a non-technical founder must sign and be audited against. Feasibility 3.**
+   (Conflicting OGL-v3 claim on `landregistry.company` — official pages contradict it; ignore.)
+2. **Competitor query, UK-phrased this time — reached the right market and found NO ATED tool.**
+   **But whitespace was scored 2, not 3**, because the same run discovered the Deadlio / Remindoo /
+   PracticeSoft / ZenWorkflow class of cheap UK deadline engines with **unverified ATED coverage.**
+   Week 20's rule cuts both ways: a null is not whitespace until the right rivals have been asked.
+   **This is the new standing rule doing useful work on its first outing.**
+3. **Strongest dimension is pricing, and it is real:** £175 ex VAT / 1 property, £275 / 2, £400 / 3
+   (`meritaccountants.co.uk`); £250 + VAT per return + £70 per property (`searsaccountants.co.uk`);
+   UK per-return software at £39–£42 and £99 for 10 credits. **Demand held at 3: adviser blogs plus
+   two tribunal cases are not a buyer.** Tribunal channel worked again — *D & G Thames Ditton*
+   [2020] UKFTT 489 (325 days late, unawareness no excuse), *Derrida Holdings* [2023] UKFTT 715.
+
+### Two other new rows, and the non-accounting streak finally broke.
+
+- **ID 032 (11) — browser extension lifting tenant/general ledgers out of Buildium and MRI Palace.
+  First row in six runs from a category the brief PREFERS.** `capterra.com` produced the complaint
+  repeatedly across *different pages* of one product's reviews — *"Cannot export Tenant Ledgers to
+  Excel"*, data tables *"only to PDF"*, *"many data table cannot be imported or exported"* — plus an
+  independent product, MRI Palace: *"cannot export to excell in liquid"*. **The API route is priced
+  out and that is why it must be an extension: Buildium's Open API *"needs a Premium Subscription"*
+  at ~$400/mo while the complaining buyer is on the $62 tier** — the ID 011 platform-dependency
+  shape exactly. Capped at 11 by three honest counterweights: two other reviewers say reports *do*
+  export to Excel (premise partly conflicted), DOM scraping breaks on vendor UI changes, and the
+  revenue data below.
+- **ID 033 (10) — payroll migration YTD extractor. Recorded as a negative finding.** Vendor-admitted
+  defect, which is this project's best evidence pattern: BrightPay's own support says there is
+  *"currently no dedicated 'export for migration'"*; `wemigrate.co.uk` says PAYE-Master *"has no
+  bulk export, so reports have to be exported one at a time."* **Killed by the second source being
+  the competitor** (WeMigrate sells exactly this) plus IRIS's own Payroll Upgrade Tool, and by
+  one-time-per-client revenue with no published price. Do not re-research.
+
+### Channels and methods
+
+- **`accountingweb.co.uk` Any Answers remains the single best channel in the project, and the
+  defect-first phrasing is why it worked.** The query that produced ID 030's voice named the
+  artefact and the failure, not the topic. **One concept per query held for an eighth run.**
+- **`capterra.com` confirmed working a SIXTH run**, and this time it produced the same complaint from
+  several independent reviewers of one product — strong enough to carry a row. **It is no longer
+  just the fallback when a vendor board is dead; it is the best non-accounting channel available.**
+- **`caselaw.nationalarchives.gov.uk` + `bailii.org` worked again** (ATED cases). Week 20's limit
+  held: it proves a regime bites, never that a buyer exists.
+- **Willingness-to-pay exact-phrase hunting — FAILED, and the failure is informative.** *"I would
+  happily pay"* / *"I'd pay for a tool"* + bookkeeper returned **zero forum voice** and only vendor
+  pages (reconciliation tools $49–$710/mo, a $39 template kit). **Under Mode B the phrase surfaces
+  SEO pages quoting it, not people saying it. Do not repeat in this form.** If Mode A ever returns,
+  this is the single highest-value thing to point it at: Reddit r/bookkeeping and r/Accounting.
+- **`indiehackers.com` returned REAL founder numbers, and they are sobering for the brief's
+  preferred categories:** **$60 MRR at 20,000 users**, **$22/month**, **$36 MRR after two years
+  part-time**. The big figures in the same results (5-figure MRR, $10k MRR) came from a
+  newsletter-backed ecosystem and a podcast summary, not founder data. **RULE ADDED: a
+  browser-extension row carries Monetization 2 by default unless a price anchor is actually found.**
+- **Xero board — NOT queried this run, for the first time.** Week 20 cut its budget to two queries
+  and called it a low-yield seam; those two queries were reallocated to accountingweb and capterra,
+  and both produced rows. **Judgement: the reallocation was correct. Keep the Xero board at zero to
+  two queries.**
+- **Pricing/valuation anchors — skipped for a second run, deliberately.** Still no listing-level
+  acquisition data in ten runs; everything on file remains asking prices or guide ranges. Resume
+  only if a listing-level datum appears. (ID 031 needed price anchors and got better ones from
+  accountancy-firm fee pages than any marketplace query has produced.)
+
+### Housekeeping
+
+- **ID 012 RETIRED** on week 20's standing nomination (Google review archive, 12, Feasibility 2 on a
+  near-fatal Google API blocker). Score frozen; moved to `## Retired Rows`.
+  **Next retirement candidate: ID 006** (ARL / click-to-cancel, 12, dived twice, premise gone quiet)
+  — **or ID 027** if its 12 is not defended.
+- **No new Stale marks were due.** ID 028 turns three weeks old in run 23; ID 027 is three weeks old
+  but sits at 12, above the threshold. **First realistic Stale candidate: ID 028 in run 23.**
+- **Active rows: 25** (+031, +032, +033, −012). **Ceiling: 13, now FOUR-way** (030, 029, 025, 017).
+  **Rows at 12: just two** (027, 006) — the thinnest the 12-band has ever been.
+- **Report length: 1,516 words** against ~1,400, after two trim passes (previous runs: 1,507 /
+  1,510 / 1,507 / 1,490). The two required tables carry roughly 115 pipe-"words" of the count.
+  No evidence was deleted to hit a number.
+
+### Guidance for next week (run 22)
+
+1. **STEP 0 first, always.** Three runs of ENOTFOUND; record the failure mode again.
+2. **APPLY THE NEW RULE BEFORE SCORING ANYTHING: query the duty/defect name directly plus
+   "software" / "tracked" / "calculates".** It killed ID 028 and capped ID 031 in one run. Run it
+   against **ID 031 (does Deadlio or Remindoo carry ATED?)** and **ID 027 (does any tool recompute
+   CIS300?)** — ID 027 is now one of only two rows left at 12 and has never had this test.
+3. **ID 030 is dived; do NOT re-dive it.** Its one open question is commercial, not research:
+   whether the duty is frequent enough per practice to carry a subscription. If a way exists under
+   Mode B to count how many small UK companies register an ERS scheme a year, that is worth a query.
+4. **Dive slot for run 22: nothing is eligible unless a new row scores 12+.** Every row at 13 is
+   dived, both rows at 12 are dived, and everything never-dived now sits at 11 or below. **Say so
+   plainly rather than padding a dive** — run 14 set that precedent and it was right.
+5. **Do NOT re-check** ID 030, ID 028, ID 029, ID 031, ID 033 (all just worked or just closed), or
+   anything Stale or Retired.
+6. **Lead with the DEFECT, find the statute second.** Defect-first is now 3-for-3 across two runs
+   (029, 030's usable half, 032). Statute-first remains 0-for-5.
+7. **Spend the non-accounting budget on `capterra.com`, not on new channels.** It produced the first
+   preferred-category row in six runs by showing the same complaint from multiple reviewers of one
+   product. **Query shape that worked: `site:capterra.com` + "cannot export" / "no way to export" +
+   a vertical.** Repeat it on untried verticals (veterinary and childcare returned nothing this run
+   — try salon, gym, dental, self-storage, funeral homes).
+8. **Do not re-research** (additions this run): **Companies House / CIC / charity late-filing
+   deadline watchdog** (closed category: PracticeSoft, ZenWorkflow, AccountancyManager, Zoho, Glide,
+   a free FD4Cast tool, and AccountingWEB's own Excel how-to), **generic practice deadline tracking**
+   (same), **Buildium API-based SaaS** (Premium ~$400/mo), **payroll migration YTD** (ID 033,
+   verdict no), **willingness-to-pay exact-phrase queries** (method failed) — plus everything on the
+   weeks 2–20 lists.
+9. **Escalation, twenty-first run — the Mode A need is now a single named target, and it is not a
+   document.** Run 20 reduced the fetch-only list to three minor items; two of them (CCOD licence
+   terms, an ATED competitor read) were answered this run under Mode B. **What Mode B demonstrably
+   CANNOT do is surface a person saying they would pay** — the exact-phrase method failed outright
+   this week. **So the ask is now specific: fetch access to Reddit (r/bookkeeping, r/Accounting) and
+   Hacker News threads, to attack the one constraint 21 runs have not moved.** Everything else the
+   project needs, Mode B has supplied.
+10. **The structural read at twenty-one runs, and it has changed.** Runs 19–20 described the vein as
+    a vendor defect in a data export, or a statutory duty with no reminder and a discovery problem.
+    **Run 21 adds the thing that actually decides these rows, and it is not the vein: it is how fast
+    a competitor can be found.** ID 028 died in one query a week after being dived; ID 031 was capped
+    by the same query shape; ID 030 survived only because its rivals are structurally blind to the
+    thing it detects. **The scarce resource in this project is not demand evidence and not build
+    feasibility — it is DEFENSIBILITY, and the cheapest test of it is reading a rival's own
+    marketing. That test is 5-for-5 and should run BEFORE a row is scored, not before it is dived.**
