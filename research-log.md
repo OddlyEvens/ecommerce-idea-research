@@ -3534,3 +3534,134 @@ HMRC authorisation plumbing, which no software can fix.** That is the row's unco
     thing it detects. **The scarce resource in this project is not demand evidence and not build
     feasibility — it is DEFENSIBILITY, and the cheapest test of it is reading a rival's own
     marketing. That test is 5-for-5 and should run BEFORE a row is scored, not before it is dived.**
+
+## 2026-12-14 (run 22) — Mode B. One row, killed on arrival by the rule installed last week; a new vendor board opened.
+
+**STEP 0 — WebFetch re-checked first, before any research. BLOCKED.** `example.com` and
+`en.wikipedia.org` both failed with `getaddrinfo ENOTFOUND`. **Mode B, run 22 of 22. The block is
+PERSISTENT and the failure mode has been ENOTFOUND (not 403) for FOUR consecutive runs** — DNS-level
+refusal by the egress allowlist, stable and unchanging. No retries, no curl, no direct HTTP.
+
+### The headline: run 21 predicted run 22's shape exactly, and it was right on both counts.
+
+Run 21 said (a) the dive slot would have **zero eligible candidates unless a new row scored 12+**,
+and (b) the scarce resource is **defensibility, testable by reading a rival's own marketing**. Both
+held. **One new row cleared the evidence bar; it scored 11; the slot stayed empty.** Said plainly
+rather than padded — run 14's precedent, now applied for the third time.
+
+### ID 034 — cleared the bar on four domains and died to the week-21 rule on the same day.
+
+MYOB AccountRight job-costing reporting. **Demand 4 and of the best available kind:** a MYOB
+moderator conceding a limit *in writing* (*"the report won't list each item separately if the same
+Account/Job is used"*), a user calling it *"a big problem"* and a **regression** (*"old versions of
+MYOB allowed this detail"*), a forum reply stating *"no such animal in MYOB reports"* for
+missing-job-code listing, and — the strongest single signal — **a user who built their own Excel
+report as a workaround**. Second and third domains from `capterra.com` (*"comes up short and becomes
+a limiter for the company"*, *"just getting basic reports is nigh impossible"*) and `techradar.com`.
+
+**Then the defect-direct query found BI4Cloud — which MYOB's own forum reply recommends inside one
+of these very threads — doing job analysis, actuals-vs-budget, WIP and detailed job P&L at A$20–40/mo.
+Whitespace 1. Composite 11. Do not build.** Plus MYOB's own Ostendo / Exo / Advanced ladder.
+
+**The rule is now 3-for-3 at changing an outcome** (killed 028, capped 031, killed 034) and it has
+never once been wasted. **It should remain the first query asked about any candidate, before scoring.**
+
+### NEW CHANNEL — `community.myob.com` works, and it is the first new vendor board since Xero went quiet.
+
+Behaves like the Xero board at its best: real user text, moderator replies conceding limits, an
+`/idea/` namespace with comment threads, staff-suggested workarounds. **Buyer is the AU/NZ bookkeeper
+and small-trades operator — a market barely touched, reachable WITHOUT the UK statutory framing that
+has dominated runs 16–21.** Two cautions learned the hard way:
+
+1. **Much of the text is OLD** — some `/idea/` comments are nine years old, and the Excel-export
+   defect that first surfaced the channel was **already fixed** (~98 days ago). **Date-check first.**
+2. **`community.myob.com` and `myob.lithium.com` are the same board on two hostnames and do NOT
+   count as two independent domains.** ID 034 only cleared the bar once Capterra and TechRadar were
+   added. Do not let a mirror pair look like corroboration.
+
+### ID 027 defended its 12 — the only row to gain standing this run.
+
+Run 21 named this test and it was run. **No tool recomputes the CIS300 before filing.** Two honest
+counterweights recorded: **Xero's own CIS audit report** *"breaks down how the figures in a monthly
+return are made up"* with bill drill-through (`blog.xero.com`), and **Maxton Software**'s *"CIS 300
+Monthly Return Online Filing"* module (a filer, not a checker). **Whitespace held at 3** — neither
+recomputes independently nor flags the materials-only omission, which is the row's actual artifact.
+Also re-confirmed: filing CIS direct to HMRC needs **Xero's paid CIS contractor add-on**.
+
+### Channels and methods
+
+- **Capterra's untried-vertical list from run 21 is now EXHAUSTED and mostly negative.** Salon
+  (**dead** — DaySmart advertises export; *"my client database was easy to transfer"*), gym (**dead**
+  — closest is a *deletion* complaint, not export), veterinary / childcare / funeral (**no
+  individual voice**, only a category aggregate). **Dental was the exception and had the best
+  multi-product voice of the sweep — and was killed on BRIEF SCOPE: the reports are patient and
+  marketing lists, i.e. PHI / HIPAA, which the brief excludes.** Good evidence does not override scope.
+- **A category average is not a complaint.** Veterinary *Data Import/Export 3.3/5* is an aggregate.
+  **Never score one.** Recorded because it was briefly tempting.
+- **Statute-first is 0-for-6.** The UK mandatory-payrolling-of-BiK dual-running year (Phase 1
+  6 Apr 2027: cars, car fuel, vans, van fuel, medical; most of the rest 6 Apr 2028; loans and
+  accommodation stay on P11D; July 2027 double Class 1A overlap) has **excellent structure, fixed
+  dates, and zero buyer voice** — `gov.uk`, Big-4, law firms and payroll vendors only. Two
+  accountingweb nodes exist but **neither surfaced as Any Answers practitioner text**, which is the
+  only accountingweb content that has ever carried a row. **Parked. This is now a rule, not a trend.**
+- **`accountingweb.co.uk` Any Answers — queried and MISSED this run**, for the first time in several
+  runs. The two attempts (a generic spreadsheet-workaround probe and a BiK probe) both returned
+  *articles* rather than Any Answers threads. **Diagnosis: both queries named a TOPIC, not an
+  artefact-plus-failure.** Run 21's own lesson, not followed. The defect-first phrasing is what works.
+- **`site:` operators are being ignored by the search tool**, consistently, all run. Site-scoping
+  must be done by putting the hostname in the query as a plain term and filtering results by hand.
+- **The ID 031 ATED defensibility test was run and came back INCONCLUSIVE** — nothing at all on
+  Deadlio or Remindoo. **The OR-form query is what failed; query each product name singly.** ID 031's
+  whitespace 2 stands as a cautious, untested score. Low priority at 11.
+- **Pricing/valuation anchors — skipped a third run, deliberately.** Still no listing-level data in
+  eleven runs. The useful price anchors again came from product listings (BI4Cloud A$20–40/mo, MYOB
+  tier gating A$35 / A$11), not marketplaces.
+
+### Housekeeping
+
+- **ID 030's Status cell CORRECTED.** Run 21 dived it and wrote the Deep Dive History row but never
+  updated the Status cell. Now reads **Strengthened + Deep-Dived (2026-12-07)**. **Lesson: write the
+  dive into BOTH places in the same edit.**
+- **No new Stale marks.** ID 028 is three weeks from first-seen but received fresh evidence on
+  2026-12-07, so it is not stale by the "no fresh evidence in 3+ weeks" reading. **It becomes due in
+  run 23 if untouched.** ID 027's 12 was defended, so **run 21's retirement nomination resolves to
+  ID 006** (click-to-cancel, dived twice, premise gone quiet) — carried forward, not executed, since
+  it was not tested this run.
+- **Active rows: 26** (+034). **Ceiling: 13, still four-way** (030, 029, 025, 017), unmoved for four
+  runs. **Rows at 12: still two** (027, 006). **The entire top 10 is dived.**
+- **Report length: ~1,320 words** against ~1,400 (previous runs: 1,516 / 1,507 / 1,510). Shorter
+  because there was genuinely less to report. No evidence was cut to hit a number.
+
+### Guidance for next week (run 23)
+
+1. **STEP 0 first, always.** Four runs of ENOTFOUND; record the failure mode again.
+2. **SPEND THE RUN ON `community.myob.com`, three to four defect-first queries, DATE-FILTERED.** It
+   is the best new channel in six runs and only one seam of it (job costing) has been worked. Try
+   inventory/stock, multi-currency, bank feeds, and the `/idea/` namespace sorted by votes.
+   **Check the thread date before scoring anything, and never count the lithium mirror as a second domain.**
+3. **Run the defect-direct defensibility query BEFORE scoring, on every candidate.** 3-for-3 at
+   changing an outcome. This is the cheapest protection the project has.
+4. **Fix the accountingweb query shape.** Name the **artefact plus the failure**, never the topic.
+   The two misses this run were both topic-shaped. This channel is still the project's best and it
+   was wasted, not exhausted.
+5. **Dive slot for run 23: eligible only if a new row reaches 12.** Everything 12-and-above is dived
+   and everything never-dived is 11 or below. **Say so plainly rather than padding** — third time.
+6. **Do NOT re-check** ID 034, ID 027, ID 030, ID 029, ID 031, ID 028, ID 033, or anything Stale or
+   Retired. **Do not re-research** the MYOB job-P&L / job-analysis half (BI4Cloud owns it), **dental
+   export tooling** (HIPAA, out of brief scope), **salon / gym / veterinary / childcare / funeral
+   verticals** (closed), **BiK mandatory payrolling** (parked, statute-first), **self-storage
+   multi-site BI** (incumbent vendors sell it) — plus everything on the weeks 2–21 lists.
+7. **Abandon the Capterra untried-vertical method; it is spent.** Five verticals closed this run for
+   one brief-ineligible hit. Capterra remains useful as **corroboration for a defect found
+   elsewhere** — that is how it earned its place on ID 034 — not as a prospecting channel.
+8. **Escalation, twenty-second run — unchanged and still a single named target.** Mode B has supplied
+   everything else; what it cannot do is **surface a person saying they would pay.** The ask remains
+   **fetch access to Reddit (r/bookkeeping, r/Accounting) and Hacker News threads.** Four runs of
+   identical DNS-level failure suggests the allowlist needs a deliberate change, not a retry.
+9. **The structural read at twenty-two runs.** Run 21 said the scarce resource is defensibility. Run
+   22 adds **where defensibility actually goes to die: the incumbent's own ecosystem.** ID 034's
+   killer was recommended by MYOB's own moderator; ID 028's killers were purpose-built rivals; ID
+   027 survives only because no one has built the recompute. **The question to ask of a candidate is
+   no longer "is there a complaint?" but "has the platform vendor already pointed its users at
+   someone else's answer?"** On a vendor board, that answer is often sitting in the same thread as
+   the complaint — which makes it cheap to find, and means it should be read before the row is scored.
