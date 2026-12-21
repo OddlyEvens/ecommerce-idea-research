@@ -3665,3 +3665,154 @@ Also re-confirmed: filing CIS direct to HMRC needs **Xero's paid CIS contractor 
    no longer "is there a complaint?" but "has the platform vendor already pointed its users at
    someone else's answer?"** On a vendor board, that answer is often sitting in the same thread as
    the complaint — which makes it cheap to find, and means it should be read before the row is scored.
+
+## 2026-12-21 (run 23) — Mode B. The 13 ceiling broke: a composite 14, and the first candidate ever to survive the defensibility test.
+
+**STEP 0 — WebFetch re-checked first, before any research. BLOCKED.** `example.com` and
+`en.wikipedia.org` both failed with `getaddrinfo ENOTFOUND`. **Mode B, run 23 of 23. The block is
+PERSISTENT and the failure mode has been ENOTFOUND (not 403) for FIVE consecutive runs** — DNS-level
+refusal by the egress allowlist, stable and unchanging. No retries, no curl, no direct HTTP.
+
+### The headline: run 22's prediction was wrong, and being wrong is the finding.
+
+Run 22 said the dive slot would be eligible "only if a new row reaches 12" and implied, after three
+empty slots, that none would. **A new row reached 14.** ID 037 — the MTD for Income Tax "year-end
+items" register and quarter-to-annual reconciliation workpaper — is **the project's first composite
+14**, breaking a four-way 13 ceiling (030, 029, 025, 017) that had stood unmoved for five runs.
+**The lesson is about where it came from, not that it exists: it came from the ONE channel run 22
+diagnosed as "wasted, not exhausted," using the query shape run 22 prescribed and run 22 itself
+failed to apply.**
+
+### THE METHOD FIX THAT WORKED — accountingweb, artefact-plus-failure, finally executed.
+
+Run 22's guidance #4 said: name the **artefact plus the failure**, never the topic. Run 22's own two
+attempts were topic-shaped and missed. **This run's first accountingweb attempt was ALSO topic-shaped
+("spreadsheet reconciliation doesn't match") and ALSO missed** — the identical error, a third time.
+**The second attempt named the artefacts (`P11D`, `CT600`) plus the failure (`won't let me` / `no way
+to`) and it returned the whole MTD vein in one query**, including the headline that became ID 037:
+*"MTD software blind spot creates year-end headache for firms"*. **The shape that works is a NOUN a
+practitioner handles plus the VERB of its failure. Topic nouns return articles; artefact nouns return
+the artefact.** Three runs of evidence now support this; stop re-learning it.
+
+### ID 037 — why it scored 14, and where it is deliberately under-scored.
+
+**Demand 4.** The defect is structural, not a vendor bug: quarterly updates carry **summary totals
+only**, so year-end items have nowhere to live. AccountingWEB states the mechanism (*"it creates a
+major blind spot for the annual tax return"*) and proposes the fix (*"a clearly labelled 'year-end
+items' category"*); `allinaccountancy.co.uk` quantifies it (**39%** of approved software cannot file
+the year-end report, **1 in 10** has no year-end functionality); `litrg.org.uk` corroborates
+independently and non-commercially. Buyer distress is quantified too: only **25%** of firms surveyed
+fully covered their time in fees, and an attendee asking *"how to create 25 to 40% more work
+capacity."* **Not 5, because the practitioner-voice leg is TITLE-ONLY AND UNREAD** — see below.
+
+**Whitespace 3 — and this is the first MIXED defensibility verdict in the project's history.** Against:
+ICAEW confirms recognised software performs the year-end adjustment-and-file step. For: **MTD
+Companion's own FAQ concedes *"the company doesn't currently export working papers from the app"***,
+and **TaxCalc's MTD Quarterly Filer stops at quarterly updates**, with the final position computed in
+a separate product. **The workpaper layer between the quarterly filer and the return producer is
+nobody's product.** Not 4, because TaxCalc and MTD Companion sit directly adjacent, and Xero
+Workpapers / Silverfin-class products were never ruled out this run.
+
+**Feasibility 4 — the strong leg, and it is strong for a structural reason worth generalising.** The
+tool **deliberately does not file**, so it needs no HMRC recognition. *Not being recognised is the
+design, not a limitation* — it is simultaneously what keeps the row inside this brief's
+no-regulatory-hurdle rule and what the incumbents cannot copy without conceding their quarterly data
+is incomplete. **This is a new pattern: in a regulated vein, the defensible product is often the one
+that refuses to touch the regulated act.**
+
+**Monetization 3.** Real anchors, all seen this run: Clearbooks **£3/client/mo** and **£50/mo**
+unlimited, Xero Simple **£7/mo**, QuickBooks Ledger **£3+VAT/mo**, Dext Solo **£12.50/mo per five
+licences**, AATAX **£5/client/YEAR**, bridging **£10–£20/mo**. Band: **£3–£7/client/mo**. Capped at 3
+because it is a companion tool competing for a slice of an already-thin per-client budget.
+
+### The defensibility rule is 5-for-5, and the mixed verdict is the new signal.
+
+Pointed at all three candidates **before** scoring, as run 22 required. It **killed ID 035** (MYOB's
+free Company Data Auditor already detects the inventory imbalance — the sellable half is the vendor's,
+in the box), **killed ID 036** (Xero already ships the `Sent To Fund` receipt date, *and* the ATO
+supplies an error-based safe harbour that removes the need to monitor at all), and **returned mixed on
+ID 037**. **New refinement: a clean PASS has never once happened in five uses. If a candidate appears
+to pass cleanly, the search was too shallow — look harder. A mixed verdict is the best realistic
+outcome and is the one to chase; a clean kill ends the row cheaply.**
+
+### Channels and methods
+
+- **`community.myob.com`, run 22's headline recommendation — WORKED AS A CHANNEL, YIELDED NO ROW
+  WORTH BUILDING.** All four prescribed seams were run. **Inventory** produced ID 035 (10, killed).
+  **Bank feeds — dead:** it is a support process, not software (moderators route every case to a
+  ticket; hiding is built in; duplication is attributed to user allocation sequence). **Multi-currency
+  — dead at the platform:** *"importing foreign currency sales-based transactions is not a feature of
+  the product"*, and the API refuses foreign-currency payments; a third party cannot route around a
+  closed import path. **`/idea/` sorted by votes — METHOD FAILED:** the search tool returns no live
+  sorted listing, and the closest hit was **11 years old with 14 votes**. **Verdict: the MYOB board is
+  real but worked out for now. Cut to zero-to-one query, like the Xero board before it.**
+- **NEW CHANNEL — `community.servicem8.com` + `developer.servicem8.com/discuss` work under Mode B.**
+  Second new vendor board in two runs, same AU/NZ trades buyer. Real quotable asks (*"The only export
+  that is currently available is in the reporting section and doesn't give us the required
+  information"*; MYOB export truncating at 255 characters). **Not scored:** ServiceM8's own Advanced
+  Reporting Pack already ships Job List and Client List CSV exports, and the invoice-export thread is
+  **~5 years old**. The surviving sliver is that no result described an *invoice-level* export.
+- **Willingness-to-pay is now 0-for-3 under Mode B and the method is RETIRED.** The Chrome Web Store
+  review probe returned only paywall grumbles (*"the paywall is bait"*; a developer retorting *"For
+  those who gave one star, it is because they didn't want to pay for it"*). Zero business users naming
+  a price. Three different attack routes have now failed: exact-phrase, forum text, review sites.
+- **Payday Super is a clean worked example of defect-first beating statute-first.** Leading with the
+  *defect* (clearing-house lag) found real user voice on two domains in one query — where six
+  statute-first attempts have found none. **Defect-first is now 5-for-5; statute-first stays 0-for-6.**
+- **Pricing anchors — the standing marketplace item is skipped a FOURTH run, and should now be dropped
+  from the weekly list.** Twelve runs have produced no listing-level acquisition datum. **Every useful
+  anchor this project has ever found came from a competitor's published price page** — ID 037's £3–£7
+  band is the clearest yet. Rename the standing item "competitor list prices" and stop asking Flippa.
+
+### Housekeeping
+
+- **ID 028 MARKED STALE.** Two readings of the rule were in conflict (first-seen: four weeks, due now;
+  last-evidence: two weeks, due run 24). **Resolved on first-seen, because the row is a flat
+  do-not-build either way.** Recorded so this is not re-litigated a third time.
+- **ID 006 remains the standing retirement nomination**, carried forward untested for a third run.
+- **Active rows: 28** (+035, +036, +037). **Ceiling: 14, held alone by 037.** Rows at 13: four. Rows
+  at 12: two (027, 006). **The top 11 is now entirely dived.**
+- **Report length: 1,518 words** against ~1,400 (previous runs: ~1,320 / 1,516 / 1,507 / 1,510), after
+  one trim pass. The two required tables carry roughly 120 pipe-"words". No evidence was cut.
+
+### Guidance for next week (run 24)
+
+1. **STEP 0 first, always.** Five runs of ENOTFOUND; record the failure mode again.
+2. **FIRST TASK, ahead of all new research: open the four UNREAD AccountingWEB Any Answers threads
+   behind ID 037** — `mtd-chaos`, `another-mtd-question`, `node/225840` (*"MTD for Income Tax Beta -
+   Be aware"*), `mtd-how-is-it-going-to-work`. **ID 037's 14 currently rests partly on trade
+   journalism, which run 22's own rule warns against. If they corroborate, Demand 4 → 5 and the row
+   is a 15. If practitioners shrug the gap off as a 2028 problem, Demand → 3 and it falls to 13.**
+   Query the thread TITLE as a plain phrase plus a defect term — never the topic.
+3. **Use the artefact-plus-failure shape on EVERY channel, not just accountingweb.** A noun a
+   practitioner handles plus the verb of its failure. It is now 3-for-3 where applied and 0-for-3
+   where a topic noun was used instead — including this run's own first miss.
+4. **Run the defect-direct defensibility query BEFORE scoring, on every candidate.** 5-for-5. **Treat
+   a clean pass as evidence of a shallow search, not of a clear field.**
+5. **Do NOT re-dive ID 037.** Its open question (#2) is an evidence question, not a dive question.
+   Its commercial question — whether firms will buy before the 31 Jan 2028 return forces them to — is
+   not answerable by research.
+6. **Do NOT re-check** ID 035, ID 036, ID 037, ID 034, ID 027, ID 030, ID 029, ID 031, ID 028, ID 033,
+   or anything Stale or Retired. **Do not re-research** MYOB bank-feed duplicates, MYOB
+   multi-currency, MYOB `/idea/` vote-sorting, simPRO/Tradify price-increase refugees, ServiceM8's
+   generic job/client export, Payday Super receipt monitoring, MYOB inventory out-of-balance — plus
+   everything on the weeks 2–22 lists.
+7. **Cut `community.myob.com` to zero-to-one query.** All four prescribed seams are worked; it
+   followed the Xero board's arc in a single run. **`community.servicem8.com` gets two queries max,
+   invoice-level only, date-checked.**
+8. **Escalation, twenty-third run — unchanged, and now with a sharper justification than ever.** Mode
+   B has supplied everything else; what it cannot do is **surface a person saying they would pay** —
+   now **0-for-3 across three distinct methods**, and the precise reason ID 037 scores 3 on
+   Monetization rather than 4. The ask remains **fetch access to Reddit (r/bookkeeping, r/Accounting)
+   and Hacker News threads**. Five runs of identical DNS-level failure means the allowlist needs a
+   deliberate change, not a retry.
+9. **The structural read at twenty-three runs, and ID 037 adds the missing third term.** Run 21: the
+   scarce resource is **defensibility**. Run 22: defensibility dies in **the incumbent's own
+   ecosystem**. **Run 23: the way to survive that ecosystem is to build the thing the incumbent
+   cannot build without admitting a defect.** TaxCalc and MTD Companion cannot ship a
+   quarter-to-annual reconciliation workpaper without conceding that their quarterly data is
+   incomplete for the annual return — which is why the gap is still open two years after everyone
+   involved could see it coming. **The question to ask of a candidate is now third-order: not "is
+   there a complaint?", not "has the vendor pointed users elsewhere?", but "would building this
+   require the incumbent to admit something it would rather not?" A yes there is worth more than any
+   amount of complaint volume.**
