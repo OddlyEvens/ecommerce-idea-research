@@ -3816,3 +3816,159 @@ outcome and is the one to chase; a clean kill ends the row cheaply.**
    there a complaint?", not "has the vendor pointed users elsewhere?", but "would building this
    require the incumbent to admit something it would rather not?" A yes there is worth more than any
    amount of complaint volume.**
+
+---
+
+## 2026-12-28 — run 24
+
+### Mode: **B** (WebFetch UNAVAILABLE — sixth consecutive run)
+
+Step 0 was run before any research, as required. `https://example.com` and
+`https://en.wikipedia.org/wiki/Main_Page` **both failed with `getaddrinfo ENOTFOUND`** — DNS-level
+refusal by the session's network allowlist, not a 403 and not a site error. Per the brief: no
+retries across the session, no curl/direct-HTTP fallback, WebSearch-only throughout. **The failure
+mode is now identical six runs running, which rules out intermittency: this is a standing
+configuration, and it will not resolve without a deliberate allowlist change.**
+
+### The run in one line
+
+**Zero new rows, four kills, one salvage, and the project's first composite 15.** The priority task
+was worth more than all five new veins combined.
+
+### The priority task succeeded, and the method that did it is reusable
+
+Run 23 shipped ID 037 at 14 while recording its own biggest caveat: the practitioner-voice leg was
+**title-only and unread**, leaving the project's best row carried partly on trade journalism. Run 23
+predicted the row would go to **15 if the threads corroborated and 13 if practitioners shrugged**.
+They corroborated. **Demand 4 → 5, composite 15 — the first in the project's history.**
+
+**The threads did better than corroborate: they produced a sharper defect than the one run 23
+scored.** Run 23's thesis was that year-end *items* have nowhere to live. The practitioner text says
+the recognised software's year-end facility handles **tax** adjustments but *"don't seem to include
+routine accounting adjustments like accruals and prepayments, only tax adjustments"*. That is a
+whole **class** of adjustment the filing chain never touches, not a labelling omission — a strictly
+better product thesis, found by reading rather than by reasoning.
+
+**Method confirmation, 2-for-2: query the thread TITLE as a plain phrase plus a defect term.** Exactly
+the shape run 23 prescribed. It worked on both attempts and is now the default for any known forum
+thread under Mode B.
+
+**Counter-evidence was found too, and is recorded on the row rather than buried:** a proposed
+workaround (post a **fifth update after Q4**) that removes the need for any tool; a practitioner
+holding that quarterly filing *"doesn't really create extra work"*; Xero's MTD IT return now live
+for beta customers; TaxCalc's Summer 2026 release. **Whitespace stayed 3 because of these.**
+
+### The salvage is the run's second-best outcome, and it came out of a kill
+
+The construction-retentions vein was opened with the artefact-plus-failure shape and **killed on
+defensibility within one query** — `Retention Track` is already on the Xero App Store doing exactly
+the job. **But the vein contained a defect that belongs to an existing row.** Xero computes the CIS
+deduction on the **gross** invoice rather than net of retention, with the reporter's own arithmetic
+(*£250 invoice, 3% retention, CIS should be £48.50 on £242.50, Xero takes £50*) and a manual journal
+per invoice as the only fix. A second board thread has **Xero Support telling customers to split
+labour and materials onto separate invoices** to work around a CIS-suffered miscalculation. **ID 027
+rose 12 → 13.**
+
+**Generalisable lesson: a vein can be dead as a product and still be alive as evidence for a row you
+already own. Do not abandon a killed vein before checking it against the backlog.** This is the first
+time the project has done that, and it converted a wasted vein into the week's second result.
+
+### Four kills, and the pattern across them is the finding
+
+Retentions tracker (Retention Track on the Xero App Store; Payapps at **£199/£699 per month + VAT**;
+free 14-column templates). UK leasehold service-charge accounts (four vendors; **not one line of real
+buyer voice in the entire result set**). Xero Projects ↔ payroll labour cost (**Xero has shipped the
+other direction** — project time into timesheets, AU first, UK/NZ following). Small-law-firm SRA
+client-account reconciliation (five vendors plus free three-way Excel templates).
+
+**NEW STANDING RULE, and it would have saved most of this run: before scoring, count how many of your
+demand sources sell a competing product. If it is most of them, you have found a market, not a gap.**
+In three of the four kills, *every* supporting source was a vendor selling the alternative
+(`kenomont`, `getcheetah`, `jacrox`, `heyfield`, `livecosts`; `servicechargesorted`, `marklet`,
+`levyboard`; `accountsforlawyers`, `writford`, `safeheld`, `matterly`, `adjurn`). **Vendor-marketing
+density is a faster whitespace test than the defensibility query itself, because it is visible in the
+result list before any second query is spent.**
+
+**The defect-direct defensibility rule is now 6-for-6 and run 23's refinement was vindicated hard:**
+pointed at five candidates, it killed four. **Still not one clean pass in six runs of use.**
+
+**Statute-first is now 0-for-7** (SRA Rule 8.3 joins the list). The structure was textbook — five-week
+cadence, COFA sign-off, no small-firm exemption — and it found zero practitioner voice, exactly like
+the six before it. **Defect-first stays the only generator that works.**
+
+### Channels and methods
+
+- **NEW CHANNEL — `forums.aat.org.uk` WORKS, and it is the right buyer** (UK bookkeepers and
+  accounting technicians). It supplied ID 037's fourth corroborating domain with real member text
+  (*"Do you have separate excel files containing such information?"*). **Caveat that matters: a
+  second, broader probe returned only STUDENT threads about the Spreadsheets exam, several from
+  2008-2021.** The board has two populations and **the query must force the practising half — name a
+  client-work artefact, never a skill or a tool.**
+- **`community.dext.com` — DEAD.** The supplier-statement gap is closed by Dext's own shipped feature
+  (its announcement calls it *"a heavily-requested feature for quite some time"*).
+- **`community.servicem8.com` — WORKED OUT, drop it.** Run 23's surviving sliver closed in one query:
+  Wink Reports already does line-item reporting with Xero integration; the request is ~5 years old.
+- **THE BRIEF'S OWN GENERIC PHRASINGS WERE TESTED AND THEY FAIL.** `"I wish there was"` / `"is there
+  a tool that"` on small-business manual work returned **ten results, every one a listicle or
+  automation-vendor blog**, zero primary-source voice. **Fourth distinct method to fail under Mode B.
+  Do not spend another query on them.** Salvage, context only: Xero's Dec 2026 survey of 1,000 US
+  owners — **~11.9 hours a week in spreadsheets**, **77% track part of the business in
+  spreadsheets** — vendor-sponsored and self-reported, so backdrop, never demand evidence.
+- **Pricing anchors: the "competitor list prices" rename from run 23 is working.** Every anchor this
+  run came from a published price page (Payapps £199/£699 + VAT). Flippa/Acquire was skipped for a
+  fifth run and **should now be considered formally dropped**, as run 23 recommended.
+
+### Housekeeping
+
+- **ID 027 repositioned** in the active table to keep rough descending order after its rise to 13.
+- **The run-24 priority lead is marked CLOSED** in the leads table so run 25 does not re-open it.
+- **Active rows: 28** (no additions — the first run since run 17 to add none). **Ceiling: 15, held
+  alone by ID 037.** Rows at 13: five (027, 029, 030, 025, 017). Rows at 12: one (006).
+- **Deep-dive slot declined for the third time**, and this run **diagnosed it rather than repeating
+  it** — see the dive-history entry for the arithmetic and the two candidate fixes.
+- **Report length: 1,456 words** against ~1,400 (previous runs: 1,518 / 1,320 / 1,516), with roughly
+  200 pipe-"words" in the four required tables. No evidence was cut to fit.
+
+### Guidance for next week (run 25)
+
+1. **STEP 0 first, always.** Six runs of ENOTFOUND; record the failure mode again.
+2. **FIRST, SETTLE THE DIVE SLOT — do not simply decline it a fourth time.** Pick one: **(a) lower
+   the floor to 11 and dive ID 032** (property-software tenant-ledger extraction — the ONLY
+   never-dived row in a preferred category, in a backlog otherwise saturated with UK/AU accounting
+   SaaS), or **(b) hold the floor at 12** and accept the slot fires only on a new 13+ row, which has
+   happened twice in nine runs. **The recommendation is (a), on diversification grounds.** Record the
+   decision either way so it is not re-litigated.
+3. **Apply the vendor-marketing-density test BEFORE spending a defensibility query.** Count competing
+   vendors in the first result list. Most of them selling the alternative = stop.
+4. **Check every killed vein against the backlog before abandoning it.** This run's second-best result
+   came from doing that once.
+5. **ID 037's one remaining open question, now 0-for-2: Xero Workpapers / Silverfin-class coverage.**
+   **Change the query shape** — go at Xero's **accountant** product pages (Xero Partner, Practice
+   Manager, `xero.com/.../accountants-bookkeepers/`), NOT MTD software comparison sites, which is what
+   both failed attempts returned. **Do not re-dive ID 037.**
+6. **Work `forums.aat.org.uk` properly — it is the one live new channel.** Name a client-work artefact
+   plus its failure; never a skill or a tool, or the student population swamps the result.
+7. **Do NOT re-research:** construction retentions tracking, UK leasehold service-charge accounts,
+   Xero Projects↔payroll labour cost, SRA client-account reconciliation, ServiceM8 exports of any
+   kind, Dext supplier statements, generic `"I wish there was"` phrasings — plus everything on the
+   weeks 2-23 lists. **Do not re-check** IDs 037, 027, 035, 036, 034, 031, 030, 029, 028, 033, or
+   anything Stale or Retired. **`community.myob.com` stays at zero-to-one query; drop ServiceM8
+   entirely.**
+8. **ID 006 remains the standing retirement nomination**, carried forward untested for a FOURTH run.
+   **Either test it next run or retire it unexamined and say so** — four runs of carrying it is now
+   itself the problem.
+9. **Escalation, twenty-fourth run.** Mode B supplied everything this run except the one thing it has
+   never supplied: **a person saying they would pay.** That is precisely why ID 037 sits at
+   Monetization 3 with a composite of 15 rather than 16. The ask is unchanged: **fetch access to
+   Reddit (r/bookkeeping, r/Accounting, r/UKPersonalFinance) and Hacker News.** Six runs of identical
+   DNS-level failure.
+10. **The structural read at twenty-four runs, and this run supplies the fourth term.** Run 21: the
+    scarce resource is **defensibility**. Run 22: defensibility dies in **the incumbent's own
+    ecosystem**. Run 23: survive it by building what the incumbent **cannot build without admitting a
+    defect**. **Run 24: the incumbent is usually already there, and you can see it in the result list
+    before you spend a query — four of five veins died to a product that was one search away.** The
+    question to ask at the START of a vein is no longer "is there a complaint?" but **"who is already
+    selling into this, and is my evidence coming from them?"** ID 037 survives every one of these
+    tests, which is why it is the only row that has ever reached 15 — and why the honest read on this
+    project is now that **it has one real candidate and twenty-seven records of why the others
+    failed.** That is a legitimate output, not a shortfall.
